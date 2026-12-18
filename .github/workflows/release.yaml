@@ -35,7 +35,7 @@ jobs:
 
   build:
     name: Build
-    uses: action-stars/build-workflows/.github/workflows/build-oci-image.yaml@b75de3ac9d21cf4bfc9c394c39225206633ce73d # v0.14.0
+    uses: action-stars/build-workflows/.github/workflows/build-oci-image.yaml@afe1310cb14bd4e410ccaf576de15a4e84962def # v0.15.0
     needs: setup
     permissions:
       artifact-metadata: write
@@ -69,7 +69,7 @@ jobs:
         shell: bash
     steps:
       - name: Install ghactl
-        uses: action-stars/ghactl-action@ee93644a33e63f19d4af8cee920710fdff236af8 # v0.1.0
+        uses: action-stars/ghactl-action@a980637e02432e06da7d86f5de07c0cc62e0f614 # v0.2.0
         with:
           token: ${{ github.token }}
           version: latest
