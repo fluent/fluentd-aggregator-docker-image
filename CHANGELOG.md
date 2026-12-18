@@ -14,6 +14,15 @@
 
 ## [UNRELEASED]
 
+## [v2.3.1] - 2026-12-18
+
+## Changed
+
+- Update Ruby OCI image from `3.4.12` to [`3.4.13`](https://github.com/ruby/ruby/releases/tag/v3_4_13). ([#143](https://github.com/fluent/fluentd-aggregator-docker-image/pull/143)) @stevehipwell
+- Update [fluent-plugin-cloudwatch-logs](https://rubygems.org/gems/fluent-plugin-cloudwatch-logs) Gem from `0.15.0` to [`0.16.0`](https://github.com/fluent-plugins-nursery/fluent-plugin-cloudwatch-logs/releases/tag/v0.16.0). ([#147](https://github.com/fluent/fluentd-aggregator-docker-image/pull/147)) @dependabot
+- Update [fluent-plugin-concat](https://rubygems.org/gems/fluent-plugin-concat) Gem from `2.6.2` to [`2.7.0`](https://github.com/fluent-plugins-nursery/fluent-plugin-concat/releases/tag/v2.7.0). ([#147](https://github.com/fluent/fluentd-aggregator-docker-image/pull/147)) @dependabot
+- Update [fluent-plugin-rewrite-tag-filter](https://rubygems.org/gems/fluent-plugin-rewrite-tag-filter) Gem from `2.4.1` to [`2.4.3`](https://github.com/fluent/fluent-plugin-rewrite-tag-filter/releases/tag/v2.4.3). ([#147](https://github.com/fluent/fluentd-aggregator-docker-image/pull/147)) @dependabot
+
 ## [v2.3.0] - 2026-11-18
 
 ### Added
@@ -94,7 +103,8 @@
 <!--
 RELEASE LINKS
 -->
-[UNRELEASED]: https://github.com/fluent/fluentd-aggregator-docker-image/compare/v2.3.0...HEAD
+[UNRELEASED]: https://github.com/fluent/fluentd-aggregator-docker-image/compare/v2.3.1...HEAD
+[v2.3.1]: https://github.com/fluent/fluentd-aggregator-docker-image/releases/tag/v2.3.1
 [v2.3.0]: https://github.com/fluent/fluentd-aggregator-docker-image/releases/tag/v2.3.0
 [v2.2.0]: https://github.com/fluent/fluentd-aggregator-docker-image/releases/tag/v2.2.0
 [v2.1.0]: https://github.com/fluent/fluentd-aggregator-docker-image/releases/tag/v2.1.0
