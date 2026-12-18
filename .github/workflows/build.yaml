@@ -52,7 +52,7 @@ jobs:
 
   build:
     name: Build
-    uses: action-stars/build-workflows/.github/workflows/build-oci-image.yaml@b75de3ac9d21cf4bfc9c394c39225206633ce73d # v0.14.0
+    uses: action-stars/build-workflows/.github/workflows/build-oci-image.yaml@afe1310cb14bd4e410ccaf576de15a4e84962def # v0.15.0
     needs: setup
     if: github.event_name == 'workflow_dispatch' || needs.setup.outputs.changed == 'true'
     permissions:
